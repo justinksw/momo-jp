@@ -110,7 +110,7 @@ function formatListDate(dateStr, todayYear) {
 }
 
 let allCards = [];
-let period = "day";
+let period = "all";
 const selectedCats = new Set();
 let categoryExpanded = false;
 
